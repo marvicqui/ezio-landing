@@ -1,0 +1,14 @@
+# Dependency directories
+node_modules/
+
+# Vercel local state and cache
+.vercel/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary guides
+guides.md
+scratch_css_layout.md
+.vercel
